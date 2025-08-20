@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# IDE and editor configs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage and test
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Cache
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# FastAPI specific
+*.db-journal
+uvicorn.log
+
+# Docker
+docker-compose.override.yml
